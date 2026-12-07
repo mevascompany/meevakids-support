@@ -1,402 +1,268 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MeevaKids Player Privacy Policy</title>
+    <title>MeevaKids Privacy Policy - Meva Mobile Studio</title>
     <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #1f2937;
+            --muted-color: #6b7280;
+            --bg-color: #f9fafb;
+            --card-bg: #ffffff;
+            --border-color: #e5e7eb;
+            --highlight-bg: #eff6ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f9f9f9;
-            padding: 20px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            padding: 20px 16px;
         }
+
         .container {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
-            background: #fff;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            background-color: var(--card-bg);
+            padding: 40px 48px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border-color);
         }
-        h1, h2, h3 {
-            color: #333;
+
+        header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
         }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 8px;
+        }
+
+        .last-updated {
+            font-size: 0.95rem;
+            color: var(--muted-color);
+            font-weight: 500;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #111827;
+            margin-top: 36px;
+            margin-bottom: 14px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin-top: 22px;
+            margin-bottom: 10px;
+        }
+
         p {
-            line-height: 1.6;
+            margin-bottom: 16px;
         }
+
+        ul {
+            margin-bottom: 16px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
         a {
-            color: #007bff;
+            color: var(--primary-color);
             text-decoration: none;
+            font-weight: 500;
         }
+
         a:hover {
             text-decoration: underline;
         }
-        ul {
-            margin-left: 20px;
+
+        .callout {
+            background-color: var(--highlight-bg);
+            border-left: 4px solid var(--primary-color);
+            padding: 16px 20px;
+            border-radius: 6px;
+            margin: 24px 0;
+        }
+
+        .callout strong {
+            color: #1e3a8a;
+        }
+
+        .contact-box {
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            padding: 20px 24px;
+            border-radius: 8px;
+            margin-top: 16px;
+        }
+
+        .contact-box p {
+            margin-bottom: 6px;
+        }
+
+        .contact-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.875rem;
+            color: var(--muted-color);
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 24px 20px;
+            }
+
+            h1 {
+                font-size: 1.65rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
         }
     </style>
 </head>
 <body>
+
 <div class="container">
+    <header>
+        <h1>MeevaKids Privacy Policy</h1>
+        <p class="last-updated">Last updated: December 7, 2026</p>
+    </header>
 
-    <h1>Privacy Policy</h1>
-    <p><strong>Last updated:</strong> 12/07/2026</p>
+    <main>
+        <p>This Privacy Policy explains how Meva Mobile Studio ("we", "us", or "our") handles information in the MeevaKids mobile application ("MeevaKids", the "App", or the "Service").</p>
 
-    <p>
-        Welcome to the Privacy Policy of Meva Mobile Studio
-        ("MeevaKids Player", "MeevaKids", "we", "our", or "the Service").
-        This document explains how we collect, use, disclose, and protect
-        your information when you use our Service.
-        We are committed to protecting the privacy of parents and children
-        and handling personal information responsibly.
-    </p>
+        <p>MeevaKids is a parent-managed video player designed to help parents create and organize a library of videos for their children. Parents can add YouTube videos, organize videos into folders, manage child profiles, and, where enabled, synchronize supported information and controls across connected devices.</p>
 
-    <h2>1. Information We Collect</h2>
+        <div class="callout">
+            <p style="margin-bottom: 0;"><strong>For parents and guardians:</strong> MeevaKids is intended to be set up and managed by a parent or legal guardian. Parents are responsible for configuring the App and deciding which videos are made available to a child.</p>
+        </div>
 
-    <h3>1.1 Personal Information</h3>
-    <p>
-        Depending on the features used, we may collect or process
-        the following information:
-    </p>
-    <ul>
-        <li>Email address used for account registration and synchronization.</li>
-        <li>Child profile names or nicknames created by parents.</li>
-        <li>Parent-created video lists, folders, and preferences.</li>
-        <li>Device information necessary to synchronize connected devices.</li>
-        <li>Subscription and premium entitlement information.</li>
-    </ul>
-    <p>
-        We do not intentionally request children's full names,
-        home addresses, phone numbers, or other unnecessary
-        personal information.
-    </p>
+        <h2>1. Information We Process</h2>
 
-    <h3>1.2 Technical and Usage Data</h3>
-    <p>
-        To provide, maintain, and improve the Service, we may
-        automatically collect limited technical information, including:
-    </p>
-    <ul>
-        <li>Device type and model.</li>
-        <li>Operating system and version.</li>
-        <li>Application version.</li>
-        <li>Crash reports and diagnostic logs.</li>
-        <li>Basic performance and application usage information.</li>
-    </ul>
+        <h3>1.1 Parent Account and Authentication Information</h3>
+        <p>If you create or use an account or sign-in feature, we and our authentication service provider may process account-related information such as a unique account identifier, authentication status, and the information needed to provide the selected sign-in method. The exact information depends on the sign-in method you use.</p>
 
-    <h3>1.3 YouTube API Services and YouTube Data</h3>
-    <p>
-        MeevaKids uses YouTube API Services, including the YouTube Data API,
-        to allow parents to search for YouTube videos and add selected
-        videos to their approved video libraries.
-    </p>
+        <h3>1.2 Child Profiles and Parent-Provided Information</h3>
+        <p>A parent may create and manage child profiles in the App. Depending on the features used, profile information may include a profile name or nickname, profile settings, and other information entered by the parent. Please do not enter a child's full name or other unnecessary identifying information into a profile.</p>
 
-    <p>
-        When a parent performs a search, we may access and process
-        information provided by YouTube, including:
-    </p>
-    <ul>
-        <li>Video titles.</li>
-        <li>Video descriptions.</li>
-        <li>Video thumbnails.</li>
-        <li>Video IDs.</li>
-        <li>Channel names and other publicly available video metadata.</li>
-    </ul>
+        <h3>1.3 Video Library and YouTube Information</h3>
+        <p>When a parent searches for or adds a YouTube video, the App may process information associated with that video, such as its YouTube video ID, title, thumbnail, channel information, and other metadata made available through YouTube API Services. The App may also store the parent's organization choices, such as folder assignments and saved-video settings, to provide the library functionality.</p>
+        <p>MeevaKids does not own YouTube videos or the content made available through YouTube. YouTube content remains subject to YouTube's terms, policies, and availability.</p>
 
-    <p>
-        This information is used to display search results and help
-        parents organize selected videos into folders and personal
-        video libraries.
-    </p>
+        <h3>1.4 Viewing Activity and App Settings</h3>
+        <p>When the relevant features are enabled, the App may process viewing activity and settings needed to provide parental management features. This may include the video being watched, playback status, viewing duration, viewing statistics, per-video playback limits, and daily or weekly screen-time settings.</p>
 
-    <p>
-        Parents decide which videos are added to their children's
-        libraries. MeevaKids does not use YouTube API Services to
-        create uncontrolled video recommendations or automatically
-        select arbitrary videos for children.
-    </p>
+        <h3>1.5 Device Synchronization and Remote Controls</h3>
+        <p>If you use connected-device or cloud synchronization features, we may process information needed to associate authorized devices with a parent account and synchronize supported library data, settings, and parental commands. This may include device identifiers or device labels, synchronization status, the current playback state, and commands requested by a parent, such as pause or video selection.</p>
 
-    <p>
-        MeevaKids does not request or collect YouTube account passwords.
-        MeevaKids does not download or store copies of YouTube
-        audiovisual content. Video playback is subject to YouTube's
-        applicable services, terms, and restrictions.
-    </p>
+        <h3>1.6 Purchases and Subscription Status</h3>
+        <p>If you purchase a subscription or other paid feature, purchase processing is handled by the relevant app store. We may receive subscription entitlement and transaction-status information through our subscription management provider, RevenueCat, so that the App can determine which paid features are available. We do not receive or store your complete payment card number through MeevaKids.</p>
 
-    <p>
-        YouTube API Services are used in accordance with the applicable
-        YouTube API Services Terms of Service and Developer Policies.
-    </p>
+        <h3>1.7 Technical and Diagnostic Information</h3>
+        <p>Our service providers may process limited technical information that is necessary to operate, secure, troubleshoot, and maintain the App. The information processed depends on the services and features enabled in the version of the App you use.</p>
 
-    <p><strong>Relevant YouTube policies:</strong></p>
-    <ul>
-        <li>
-            <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">
-                YouTube Terms of Service
-            </a>
-        </li>
-        <li>
-            <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service"
-               target="_blank" rel="noopener noreferrer">
-                YouTube API Services Terms of Service
-            </a>
-        </li>
-        <li>
-            <a href="https://developers.google.com/youtube/terms/developer-policies"
-               target="_blank" rel="noopener noreferrer">
-                YouTube API Services Developer Policies
-            </a>
-        </li>
-    </ul>
+        <h2>2. How We Use Information</h2>
+        <p>Information described in this Policy may be used to:</p>
+        <ul>
+            <li>Provide parent account and authentication functionality;</li>
+            <li>Create and manage child profiles and parent-approved video libraries;</li>
+            <li>Search for YouTube videos and display video information;</li>
+            <li>Organize saved videos into folders;</li>
+            <li>Provide viewing history, statistics, and parental management features;</li>
+            <li>Apply screen-time settings and per-video playback limits;</li>
+            <li>Synchronize supported information across a parent's connected devices;</li>
+            <li>Process and validate subscription entitlements;</li>
+            <li>Maintain the security, reliability, and functionality of the Service;</li>
+            <li>Respond to support requests and comply with legal obligations.</li>
+        </ul>
 
-    <h2>2. How We Use Your Information</h2>
-    <p>We use information for the following purposes:</p>
-    <ul>
-        <li>To provide and operate MeevaKids.</li>
-        <li>To enable parents to search for and organize YouTube videos.</li>
-        <li>To manage child profiles and approved video libraries.</li>
-        <li>To synchronize information between parent and child devices.</li>
-        <li>To provide cloud backup and restore functionality.</li>
-        <li>To provide parental controls and screen-time management.</li>
-        <li>To display viewing statistics and usage information.</li>
-        <li>To manage subscriptions and premium features.</li>
-        <li>To diagnose technical issues and improve application performance.</li>
-        <li>To protect the security and integrity of the Service.</li>
-    </ul>
+        <h2>3. YouTube API Services</h2>
+        <p>MeevaKids uses YouTube API Services to search for YouTube videos and retrieve video-related information. By using features that access YouTube API Services, you also agree to be bound by the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.</p>
+        <p>Information about how Google handles information collected through YouTube API Services is available in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+        <p>You can review the <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" target="_blank" rel="noopener noreferrer">YouTube API Services Terms of Service</a> for additional information about the requirements that apply to applications using YouTube API Services.</p>
+        <p>YouTube video availability, metadata, and playback are controlled by YouTube and may change independently of MeevaKids. We do not represent that MeevaKids is sponsored by, endorsed by, or affiliated with YouTube or Google.</p>
 
-    <p>
-        We do not sell personal information to third parties.
-        We do not use children's information for behavioral advertising
-        or commercial profiling.
-    </p>
+        <h2>4. Third-Party Services</h2>
 
-    <h2>3. Data Sharing and Third-Party Services</h2>
-    <p>
-        We may use trusted third-party service providers to operate
-        and maintain MeevaKids.
-    </p>
+        <h3>4.1 Google Firebase</h3>
+        <p>MeevaKids uses Google Firebase services for functions such as authentication, cloud data storage, and synchronization, where those features are enabled. Information processed by Firebase may include account identifiers and the App information described in this Policy. Google's privacy information is available at: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
 
-    <h3>3.1 Firebase</h3>
-    <p>
-        We may use Firebase services, including Firebase Authentication,
-        Cloud Firestore, and Firebase Crashlytics, for account
-        authentication, cloud synchronization, data storage,
-        and crash reporting.
-    </p>
+        <h3>4.2 RevenueCat</h3>
+        <p>MeevaKids uses RevenueCat to help manage subscription status and entitlement information. Purchases are completed through the applicable app store. For more information about RevenueCat's data practices, see <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.</p>
 
-    <h3>3.2 RevenueCat</h3>
-    <p>
-        We may use RevenueCat to manage subscriptions, purchases,
-        and premium access entitlements.
-    </p>
+        <h3>4.3 YouTube / Google</h3>
+        <p>YouTube API Services are used as described in Section 3. Your use of YouTube features is also subject to YouTube's terms and Google's applicable policies.</p>
 
-    <p>
-        These providers process information according to their
-        respective privacy policies and applicable data protection
-        requirements. We only share information with service providers
-        when necessary to provide and maintain the Service.
-    </p>
+        <h2>5. Sharing of Information</h2>
+        <p>We do not sell personal information. We may share or make information available to service providers only as reasonably necessary to operate the App, including authentication, cloud storage and synchronization, YouTube API functionality, and subscription management.</p>
+        <p>We may also disclose information where required by law, to respond to valid legal requests, to protect the rights and safety of users, or to address security or fraud concerns.</p>
 
-    <p><strong>Third-party privacy policies:</strong></p>
-    <ul>
-        <li>
-            <a href="https://policies.google.com/privacy"
-               target="_blank" rel="noopener noreferrer">
-                Google Privacy Policy
-            </a>
-        </li>
-        <li>
-            <a href="https://www.revenuecat.com/privacy/"
-               target="_blank" rel="noopener noreferrer">
-                RevenueCat Privacy Policy
-            </a>
-        </li>
-    </ul>
+        <h2>6. Children's Privacy and Parental Responsibility</h2>
+        <p>MeevaKids is designed for children to use under the supervision and management of a parent or legal guardian. Parent account setup, configuration, video selection, and connected-device management should be performed by an adult.</p>
+        <p>Child profiles are created and managed by the parent. We ask parents not to provide more information about a child than is needed to use the App. Parents should not use a child's full name, contact details, or other sensitive identifying information as a profile name.</p>
+        <p>If you are a parent or guardian and believe that information about a child has been provided to us inappropriately, contact us at <a href="mailto:companyofmeva@gmail.com">companyofmeva@gmail.com</a>. We will review the request and take appropriate action as required by applicable law.</p>
 
-    <h2>4. Data Sharing</h2>
-    <p>
-        We do not sell, rent, or trade personal information.
-        Information may be shared with:
-    </p>
-    <ul>
-        <li>Service providers that help us operate the application.</li>
-        <li>Cloud infrastructure providers responsible for storing
-            and synchronizing user data.</li>
-        <li>Authorities when disclosure is required by applicable law.</li>
-    </ul>
+        <h2>7. Data Retention</h2>
+        <p>We retain information for as long as reasonably necessary to provide the features you use, maintain account and synchronization functionality, meet legal obligations, resolve disputes, and enforce our agreements. Retention may vary depending on the type of information and the feature involved.</p>
 
-    <p>
-        YouTube search requests are processed through YouTube API Services.
-        Information returned by YouTube is used to provide the requested
-        search functionality.
-    </p>
+        <h2>8. Data Deletion and Your Privacy Choices</h2>
+        <p>You may request deletion of information associated with your MeevaKids account by contacting us at <a href="mailto:companyofmeva@gmail.com?subject=MeevaKids%20Data%20Deletion%20Request">companyofmeva@gmail.com</a> using the subject line <strong>"MeevaKids Data Deletion Request"</strong>.</p>
+        <p>To help us locate the relevant account, please send the request from the email address associated with your account, if applicable, and provide any information reasonably needed to identify the account. Do not send passwords or payment card details.</p>
+        <p>After verifying the request, we will delete or anonymize information that we control, subject to applicable legal, security, and legitimate record-retention requirements. Information held by third-party providers may also be subject to their own retention and deletion processes. Deleting the App from a device does not necessarily delete cloud-stored account information.</p>
+        <p>You can manage device permissions, including any optional permissions requested by the App, through your device settings.</p>
 
-    <h2>5. Advertising and Tracking</h2>
-    <p>
-        MeevaKids is designed to provide an ad-free video management
-        experience. We do not use children's personal information
-        for targeted advertising or behavioral profiling.
-    </p>
+        <h2>9. Data Security</h2>
+        <p>We use reasonable technical and organizational measures designed to protect information processed through MeevaKids. However, no method of electronic transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
 
-    <h2>6. Cookies and Similar Technologies</h2>
-    <p>
-        The MeevaKids mobile application does not use browser cookies
-        for behavioral advertising or cross-site tracking.
-        Some third-party service providers may use technical identifiers
-        or similar technologies to provide security, authentication,
-        diagnostics, and application functionality.
-    </p>
+        <h2>10. International Data Processing</h2>
+        <p>Our service providers may process or store information in countries other than the country where you live. Where required by applicable data protection law, appropriate safeguards will be used for international transfers.</p>
 
-    <h2>7. Data Security</h2>
-    <p>
-        We implement reasonable technical and organizational security
-        measures to protect information against unauthorized access,
-        alteration, disclosure, or destruction.
-    </p>
-    <p>
-        These measures may include secure communication protocols,
-        access restrictions, and appropriate cloud security controls.
-        However, no electronic storage or transmission method can
-        be guaranteed to be completely secure.
-    </p>
+        <h2>11. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy to reflect changes to MeevaKids, our service providers, or applicable legal requirements. We will update the "Last updated" date when changes are made. Please review this page periodically.</p>
 
-    <h2>8. Data Retention</h2>
-    <p>
-        We retain personal information only for as long as necessary
-        to provide the Service, fulfill legitimate operational purposes,
-        or comply with legal obligations.
-    </p>
-    <p>
-        Cloud-stored information is retained while the associated
-        account and services remain active, unless deletion is requested
-        or retention is otherwise required by law.
-    </p>
-    <p>
-        YouTube API Data is handled in accordance with applicable
-        YouTube API Services policies, including their data storage,
-        refresh, and deletion requirements. We do not retain
-        YouTube API Data indefinitely.
-    </p>
+        <h2>12. Contact Us</h2>
+        <p>If you have questions, privacy concerns, or a data deletion request, please contact:</p>
+        <div class="contact-box">
+            <p><strong>Meva Mobile Studio</strong></p>
+            <p>Email: <a href="mailto:companyofmeva@gmail.com">companyofmeva@gmail.com</a></p>
+        </div>
+    </main>
 
-    <h2>9. Data Deletion and User Rights</h2>
-    <p>
-        Parents and account holders may request the deletion of their
-        personal information and associated application data.
-    </p>
-
-    <p>Users can:</p>
-    <ul>
-        <li>Remove saved videos from their libraries.</li>
-        <li>Delete folders and child profiles.</li>
-        <li>Remove information stored within the application.</li>
-        <li>Request deletion of cloud-stored account data.</li>
-        <li>Contact us to request deletion or assistance.</li>
-    </ul>
-
-    <p>
-        To request account or data deletion, please contact us:
-    </p>
-    <p>
-        <strong>Email:</strong>
-        <a href="mailto:companyofmeva@gmail.com">
-            companyofmeva@gmail.com
-        </a>
-    </p>
-
-    <p>
-        Please include the email address associated with your account
-        and clearly indicate that you are requesting data deletion.
-        We will review and process valid deletion requests as soon as
-        reasonably possible and within the timeframes required by
-        applicable laws and YouTube API Services policies.
-    </p>
-
-    <p>
-        Deleting information from MeevaKids does not delete the original
-        videos or information stored by YouTube. To manage or delete
-        information held by YouTube, users must use YouTube's own services.
-    </p>
-
-    <h2>10. Children's Privacy</h2>
-    <p>
-        MeevaKids is designed for families and children, with parents
-        responsible for managing and approving video content.
-        Parents are responsible for creating child profiles,
-        selecting approved videos, and managing parental controls.
-    </p>
-    <p>
-        We do not knowingly collect personal information directly
-        from children for advertising or commercial profiling purposes.
-    </p>
-    <p>
-        We aim to comply with applicable children's privacy laws,
-        including the Children's Online Privacy Protection Act (COPPA)
-        and applicable GDPR provisions concerning children's data.
-    </p>
-    <p>
-        If you believe that a child has provided personal information
-        inappropriately, please contact us so that we can investigate
-        and take appropriate action.
-    </p>
-
-    <h2>11. International Data Transfers</h2>
-    <p>
-        Some information may be processed or stored on servers located
-        outside the user's country of residence.
-        Where required, appropriate safeguards will be applied to
-        international transfers in accordance with applicable
-        data protection laws.
-    </p>
-
-    <h2>12. External Services and Links</h2>
-    <p>
-        MeevaKids uses YouTube API Services to provide video search
-        and related functionality. YouTube is an independent
-        third-party service and operates under its own terms
-        and privacy policies.
-    </p>
-    <p>
-        We encourage parents to review:
-    </p>
-    <ul>
-        <li>
-            <a href="https://www.youtube.com/t/terms"
-               target="_blank" rel="noopener noreferrer">
-                YouTube Terms of Service
-            </a>
-        </li>
-        <li>
-            <a href="https://policies.google.com/privacy"
-               target="_blank" rel="noopener noreferrer">
-                Google Privacy Policy
-            </a>
-        </li>
-    </ul>
-
-    <h2>13. Changes to This Privacy Policy</h2>
-    <p>
-        We may update this Privacy Policy from time to time to reflect
-        changes in our application, services, or legal requirements.
-        Any updates will be published on this page with a revised
-        Last Updated date. We encourage users to review this policy
-        periodically.
-    </p>
-
-    <h2>14. Contact Us</h2>
-    <p>
-        If you have questions, concerns, or requests regarding this
-        Privacy Policy, please contact us:
-    </p>
-    <p>
-        <strong>Developer:</strong> Meva Mobile Studio<br>
-        <strong>Application:</strong> MeevaKids Player<br>
-        <strong>Email:</strong>
-        <a href="mailto:companyofmeva@gmail.com">
-            companyofmeva@gmail.com
-        </a>
-    </p>
-
+    <footer>
+        &copy; 2026 Meva Mobile Studio. All rights reserved.
+    </footer>
 </div>
+
 </body>
 </html>
